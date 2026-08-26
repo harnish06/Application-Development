@@ -9,5 +9,6 @@ module.exports = {
   ],
   moduleNameMapper: {
     '^axios$': require.resolve('axios/lib/axios.js'),
+    '^canvas$': '<rootDir>/src/tests/__mocks__/canvas.js',
   },
 };
